@@ -1,6 +1,4 @@
-# 📚 Base de Conhecimento – Berry Consultoria
-
-Bem-vindo à **Base de Conhecimento da Berry Consultoria**.  
+📚 Bem-vindo à **Base de Conhecimento da Berry Consultoria**.  
 Este espaço foi criado para centralizar informações, documentações, cenários de teste, boas práticas e demais artefatos relacionados aos sistemas e projetos da Berry.
 
 Nosso objetivo é fornecer um repositório **aberto e acessível**, que facilite a **consulta, aprendizado e colaboração**, garantindo que o conhecimento esteja disponível para todos que precisarem.
