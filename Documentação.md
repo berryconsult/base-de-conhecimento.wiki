@@ -25,4 +25,8 @@ Todos são convidados a **contribuir** com novas informações, atualizações e
 
 ## 🌐 Sobre a Berry Consultoria
 
-A **Berry Consultoria** é especializada em soluções de tecnologia e qualidade de sof
+A **Berry Consultoria** é especializada em soluções de tecnologia e qualidade de software, apoiando empresas na transformação digital por meio de inovação, eficiência e confiança.  
+
+Saiba mais em: [berryconsult.com](https://berryconsult.com/)
+
+---
